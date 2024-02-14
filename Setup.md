@@ -4,7 +4,7 @@
    - [ESPHome with Home Assistant.](https://github.com/Hasatio/esphome/wiki/ESPHome#2-esphome-homeassistant) Requires [Home Assistant](https://github.com/Hasatio/esphome/wiki/Home-Assistant) installation.
 
 # 2. Create/Edit yaml files
-- Esphome uses file with "yaml" extension. [example1](https://github.com/Hasatio/esphome/blob/main/yaml/devkit-s-l.yaml) or [example2](https://github.com/Hasatio/esphome/blob/main/yaml/devkit-s-r.yaml) yaml files can be downloaded and used with personal arrangements. or [you can create](https://github.com/Hasatio/esphome/wiki/ESPHome#2-new-yamlproject-file) and edit your own yaml file using the examples.
+- Esphome uses file with "yaml" extension. [example1](https://github.com/Hasatio/esphome/blob/main/yaml/devkit-s-l.yaml) or [example2](https://github.com/Hasatio/esphome/blob/main/yaml/devkit-s-r.yaml) yaml files can be downloaded and used with personal arrangements. Or [you can create](https://github.com/Hasatio/esphome/wiki/ESPHome#2-new-yamlproject-file) and edit your own yaml file using the examples.
 - Edit the ssid and password in the Wifi section in the yaml file according to your own network.
 
 # 3. [Upload program on the device](https://github.com/Hasatio/esphome/wiki/ESPHome#3-upload-device)
